@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Morganmart Delivery - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#006e2f",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-tertiary-fixed": "#341100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "primary-fixed": "#6bff8f",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "primary": "#006e2f",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#ff8e4d",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed": "#001a42",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9ff",
+                    "primary-fixed-dim": "#4ae176",
+                    "tertiary": "#9d4300",
+                    "secondary-container": "#2170e4",
+                    "outline": "#6d7b6c",
+                    "inverse-surface": "#213145",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-tertiary-fixed-variant": "#783200",
+                    "on-surface-variant": "#3d4a3d",
+                    "secondary": "#0058be",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-high": "#dce9ff",
+                    "outline-variant": "#bccbb9",
+                    "on-tertiary-container": "#6d2d00",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff4ff",
+                    "on-primary-fixed": "#002109",
+                    "surface": "#f8f9ff",
+                    "tertiary-fixed-dim": "#ffb690",
+                    "on-primary-container": "#004b1e",
+                    "surface-variant": "#d3e4fe",
+                    "primary-container": "#22c55e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(11,28,48,0.06)] flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-700 dark:text-green-500 text-3xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="text-xl font-extrabold text-green-700 dark:text-green-500 font-['Plus_Jakarta_Sans'] tracking-tight">Morganmart</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex gap-6 mr-6">
+<a class="text-green-700 font-bold font-['Plus_Jakarta_Sans'] transition-colors" href="#">Dashboard</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-green-600 transition-colors" href="#">Inventory</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-green-600 transition-colors" href="#">Riders</a>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-green-50 transition-colors">
+<span class="material-symbols-outlined text-slate-500">notifications</span>
+</button>
+<img alt="Admin" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container" data-alt="Close up portrait of a professional business administrator in a well lit modern office environment smiling confidently" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKOrkKHDdyhBuvzrwepwtnyLAqTfdQjr9iOoqjvTe16C2Z1TxzRYqSMlRxBzHEI5YFBsGy0v2WINnKXv-D84HwPrO-wV5tTDMiO4qVBm26sPii5Vw7UCEer5HAYfp7RNN5tPqwbfToStLAIebrJvT1tE5AL6lHRJte06o1p6l7cc785QQpTIRdnoLjzmj3oVAP1k4iGQ2ELmLb89rCfjmCDKzF4UvP2fzYBdgPSW9Iw9PX1WhHfV5JQLhWMFVyX0THdkXuzP98DlQ9"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Dashboard Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-6">
+<div class="flex flex-col gap-1">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">Live Orders</h1>
+<p class="text-outline font-medium">Monitoring 24 real-time delivery sessions</p>
+</div>
+<div class="flex gap-2 p-1.5 bg-surface-container-low rounded-full shadow-inner overflow-x-auto no-scrollbar max-w-full">
+<button class="px-6 py-2 rounded-full bg-primary-container text-on-primary-container font-bold text-sm transition-all shadow-sm">New (12)</button>
+<button class="px-6 py-2 rounded-full text-outline font-semibold text-sm hover:bg-white/50 transition-all">Pending</button>
+<button class="px-6 py-2 rounded-full text-outline font-semibold text-sm hover:bg-white/50 transition-all">Out for Delivery</button>
+<button class="px-6 py-2 rounded-full text-outline font-semibold text-sm hover:bg-white/50 transition-all">Completed</button>
+</div>
+</div>
+<!-- Bento Grid Stats Section -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+<div class="md:col-span-2 p-8 rounded-xl bg-surface-container-low relative overflow-hidden group">
+<div class="relative z-10">
+<span class="text-xs font-bold uppercase tracking-widest text-primary mb-4 block">Peak Performance</span>
+<h3 class="text-3xl font-bold mb-2">Average Delivery: 22m</h3>
+<p class="text-sm text-outline max-w-[200px]">8% faster than last week's average grocery turnaround.</p>
+</div>
+<div class="absolute right-0 bottom-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">timer</span>
+</div>
+</div>
+<div class="p-8 rounded-xl bg-secondary-container text-on-secondary-container">
+<span class="text-xs font-bold uppercase tracking-widest opacity-80 mb-4 block">Active Riders</span>
+<h3 class="text-4xl font-bold mb-1">42</h3>
+<p class="text-sm opacity-90">18 on route, 24 available</p>
+</div>
+<div class="p-8 rounded-xl bg-tertiary-container text-on-tertiary-container">
+<span class="text-xs font-bold uppercase tracking-widest opacity-80 mb-4 block">Revenue Today</span>
+<h3 class="text-4xl font-bold mb-1">$4.2k</h3>
+<p class="text-sm opacity-90">+12.5% from yesterday</p>
+</div>
+</section>
+<!-- Orders List (Mag-Editorial Style) -->
+<div class="flex flex-col gap-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Order Card 1 -->
+<article class="group bg-surface-container-lowest rounded-lg border-2 border-transparent hover:border-primary/10 transition-all flex flex-col p-6 shadow-[0_20px_40px_rgba(11,28,48,0.04)]">
+<div class="flex justify-between items-start mb-6">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-primary uppercase tracking-tighter mb-1">Order #MM-90421</span>
+<h4 class="text-xl font-bold text-on-surface">Eleanor Shellstrop</h4>
+</div>
+<div class="h-10 w-10 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">shopping_basket</span>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">location_on</span>
+<span class="text-sm text-outline-variant truncate">742 Evergreen Terrace, Springfield</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">payments</span>
+<span class="text-sm font-bold text-on-surface">Digital Wallet (Paid)</span>
+</div>
+<div class="flex items-center gap-2 mt-4">
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-[11px] font-extrabold uppercase tracking-widest">Fresh Picked</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-bold">12 Items</span>
+</div>
+</div>
+<div class="mt-auto space-y-4">
+<div class="flex items-center justify-between">
+<label class="text-[10px] font-bold text-outline uppercase tracking-widest">Update Status</label>
+<select class="bg-surface-container-low border-none rounded-full text-xs font-bold py-1.5 pl-3 pr-8 focus:ring-2 focus:ring-primary/20">
+<option>New Order</option>
+<option>Preparing</option>
+<option>Awaiting Rider</option>
+</select>
+</div>
+<button class="w-full py-4 bg-primary text-white rounded-full font-bold flex items-center justify-center gap-2 hover:bg-surface-tint active:scale-95 transition-all shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined text-xl">directions_bike</span>
+                            Assign Rider
+                        </button>
+</div>
+</article>
+<!-- Order Card 2 -->
+<article class="group bg-surface-container-lowest rounded-lg flex flex-col p-6 shadow-[0_20px_40px_rgba(11,28,48,0.04)]">
+<div class="flex justify-between items-start mb-6">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-primary uppercase tracking-tighter mb-1">Order #MM-90422</span>
+<h4 class="text-xl font-bold text-on-surface">Michael Realman</h4>
+</div>
+<div class="h-10 w-10 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">location_on</span>
+<span class="text-sm text-outline-variant truncate">312 Baker Street, London</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">credit_card</span>
+<span class="text-sm font-bold text-on-surface">Visa •••• 4492</span>
+</div>
+<div class="flex items-center gap-2 mt-4">
+<span class="px-3 py-1 rounded-full bg-error-container text-on-error-container text-[11px] font-extrabold uppercase tracking-widest">Express</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-bold">4 Items</span>
+</div>
+</div>
+<div class="mt-auto space-y-4">
+<div class="flex items-center justify-between">
+<label class="text-[10px] font-bold text-outline uppercase tracking-widest">Update Status</label>
+<select class="bg-surface-container-low border-none rounded-full text-xs font-bold py-1.5 pl-3 pr-8 focus:ring-2 focus:ring-primary/20">
+<option>New Order</option>
+<option selected="">Preparing</option>
+<option>Awaiting Rider</option>
+</select>
+</div>
+<button class="w-full py-4 bg-primary text-white rounded-full font-bold flex items-center justify-center gap-2 hover:bg-surface-tint active:scale-95 transition-all shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined text-xl">directions_bike</span>
+                            Assign Rider
+                        </button>
+</div>
+</article>
+<!-- Order Card 3 (Featured/Urgent Layout) -->
+<article class="group bg-surface-container-low rounded-lg flex flex-col p-6 shadow-[0_20px_40px_rgba(11,28,48,0.04)] relative">
+<div class="absolute top-0 right-0 pt-3 pr-3">
+<div class="flex items-center gap-1.5 bg-white/50 backdrop-blur px-3 py-1 rounded-full text-tertiary font-bold text-[10px] uppercase tracking-widest">
+<span class="animate-pulse w-2 h-2 bg-tertiary rounded-full"></span>
+                            Priority
+                        </div>
+</div>
+<div class="flex justify-between items-start mb-6">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-primary uppercase tracking-tighter mb-1">Order #MM-90423</span>
+<h4 class="text-xl font-bold text-on-surface">Tahani Al-Jamil</h4>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">location_on</span>
+<span class="text-sm text-outline-variant truncate">Penthouse A, Park Avenue</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">payments</span>
+<span class="text-sm font-bold text-on-surface">Cash on Delivery</span>
+</div>
+<div class="flex items-center gap-2 mt-4">
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-[11px] font-extrabold uppercase tracking-widest">Premium Organic</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-bold">32 Items</span>
+</div>
+</div>
+<div class="mt-auto space-y-4">
+<div class="flex items-center justify-between">
+<label class="text-[10px] font-bold text-outline uppercase tracking-widest">Update Status</label>
+<select class="bg-surface-container-lowest border-none rounded-full text-xs font-bold py-1.5 pl-3 pr-8 focus:ring-2 focus:ring-primary/20">
+<option>New Order</option>
+<option>Preparing</option>
+<option selected="">Awaiting Rider</option>
+</select>
+</div>
+<button class="w-full py-4 bg-primary text-white rounded-full font-bold flex items-center justify-center gap-2 hover:bg-surface-tint active:scale-95 transition-all shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined text-xl">directions_bike</span>
+                            Assign Rider
+                        </button>
+</div>
+</article>
+</div>
+</div>
+</main>
+<!-- Assign Rider Drawer Overlay (Simulated State) -->
+<div class="fixed inset-0 z-[100] pointer-events-none">
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-lg bg-white rounded-t-xl p-8 shadow-[0_-20px_60px_rgba(0,0,0,0.15)] translate-y-full transition-transform duration-500 ease-out flex flex-col gap-6" id="rider-drawer">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-bold">Select Available Rider</h3>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="space-y-4 max-h-[400px] overflow-y-auto no-scrollbar">
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/20 transition-all cursor-pointer">
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a friendly delivery rider wearing a helmet and green uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsSqKOcoFVsfV33SXagiHBFlPy-9s2d-l-HeCVXzKFxutsG7vucagqJqgckdYW94rqQG9qCrLIKObEket3wi5UgxqYEgyAXCq-io5hfktxFE_wIvSHk3v9G4dH3dfngu_nNMCYxXNftq31m6I7jqE4C3PK-r6CDURSLniTqV2xbV5ewgM2UFnvNcDlO9156jXY5hqgewygodoW_209nT6wj8VlV3UkmSbbNbqPgWHm8l2CvVTPLES4qU5blePA-10dTc2KQYZXWRuV"/>
+<div>
+<p class="font-bold">Marco Rossi</p>
+<p class="text-xs text-outline">E-Bike • 0.2 miles away</p>
+</div>
+</div>
+<span class="text-xs font-bold text-primary">Available</span>
+</div>
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/20 transition-all cursor-pointer">
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Close up shot of a professional delivery driver in casual attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6G3Nl_615ydOZ7vLfsIctApSh6HOCj98o24HNrkksGdRVanFN1fOqrDJVkSHWWcbDnK5kk5-mZY7xkSdq538z30RC7xyN-PYljD5Kzf53QeeX1RmPN2Cqi21ChF76Pg-u9mwz9lR2AX4I5rWjhWB9qBOwAXXKNacs19tiZMfK_MiXkh7zI916GlumHH0p23Wf8nzxP38LCvLVD1exfGsLayqRXpjH8mjKQMk5GMFAMEsLWfrYXkD_5AGeryN4U7Zm-pXTBrDSVMv1"/>
+<div>
+<p class="font-bold">David Chen</p>
+<p class="text-xs text-outline">Motorbike • 1.1 miles away</p>
+</div>
+</div>
+<span class="text-xs font-bold text-primary">Available</span>
+</div>
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/20 transition-all cursor-pointer">
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Man smiling for profile photo wearing work uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDStwaYO5qAP6wIj3cTQ3oEtYLysyXjeyCAC4WA1Q5B1nZZ6_Ykiso9dKik8wIKtY3qS0r1eKrBN-nG2gViwfzWS4HDBEidq7c018C7-4OdQQNiGbhJ5YbQaHGWftZ6j7xVVkyldystxILL6JURvkYZeUcPawxEF-bls66Q4NYtYSannUyz75NgqcuZeVgZtxoTgCJAEqj09NG4-K7AoqRehpJh5H9zcmI7ZMOKlq-NcLU84GA5aG8lE3IbsT5GSPrJ2qw-o7PxQq1b"/>
+<div>
+<p class="font-bold">Samuel Smith</p>
+<p class="text-xs text-outline">Car • 0.8 miles away</p>
+</div>
+</div>
+<span class="text-xs font-bold text-primary">Available</span>
+</div>
+</div>
+<button class="w-full py-4 bg-on-surface text-white rounded-full font-bold">Confirm Assignment</button>
+</div>
+</div>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl z-50 rounded-t-[3rem] shadow-[0_-10px_40px_rgba(11,28,48,0.06)]">
+<a class="flex flex-col items-center justify-center bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-400 rounded-full px-5 py-2 cubic-bezier(0.4,0,0.2,1) duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Track</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+<!-- FAB for Global Search/Add (Contextual) -->
+<button class="fixed bottom-28 right-8 md:bottom-8 w-14 h-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center group active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</body></html>

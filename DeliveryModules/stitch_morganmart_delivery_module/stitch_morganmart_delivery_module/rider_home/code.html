@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Morganmart Delivery - Rider Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#006e2f",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-tertiary-fixed": "#341100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "primary-fixed": "#6bff8f",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "primary": "#006e2f",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#ff8e4d",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed": "#001a42",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9ff",
+                    "primary-fixed-dim": "#4ae176",
+                    "tertiary": "#9d4300",
+                    "secondary-container": "#2170e4",
+                    "outline": "#6d7b6c",
+                    "inverse-surface": "#213145",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-tertiary-fixed-variant": "#783200",
+                    "on-surface-variant": "#3d4a3d",
+                    "secondary": "#0058be",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-high": "#dce9ff",
+                    "outline-variant": "#bccbb9",
+                    "on-tertiary-container": "#6d2d00",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff4ff",
+                    "on-primary-fixed": "#002109",
+                    "surface": "#f8f9ff",
+                    "tertiary-fixed-dim": "#ffb690",
+                    "on-primary-container": "#004b1e",
+                    "surface-variant": "#d3e4fe",
+                    "primary-container": "#22c55e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(11,28,48,0.06)] flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest ring-2 ring-primary/20">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="professional portrait of a friendly delivery rider smiling in natural outdoor light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe56pRBYD68heokQY_SQq4jPMJZdiKpH8Tj21NgKa8kOrxK-FJ4Rk6QxRKydHQTJyGDgq3-hW7sFNhVzfo0kw6ZtX4ksGzfxu10Or-tV7HS3AjbB3B8kDuo79PApMSuh9hLF7iKXtVgz-ikddvg0rxfOlfeV0OdnVTkQGmuEy2OLtBrPic0eEjY-7wk1KvrwimMnq1yDsrBYeFU4K5sWhG1OrYpWmqHBQnmvfVQfZEYC-2sZUMdP_dTNVE7oF4a3QA1fq9UiZA1D1E"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-primary uppercase tracking-widest leading-none mb-1">Active Now</span>
+<span class="text-xl font-extrabold text-green-700 dark:text-green-500 font-['Plus_Jakarta_Sans'] tracking-tight">Morganmart</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-green-700 dark:text-green-500" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Hero: New Order Alert -->
+<section class="relative overflow-hidden bg-gradient-to-br from-primary to-primary-container rounded-xl p-6 shadow-[0_20px_40px_rgba(0,110,47,0.15)] group">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-white/10 rounded-full blur-3xl group-hover:bg-white/20 transition-colors"></div>
+<div class="flex justify-between items-start mb-4">
+<div class="bg-white/20 backdrop-blur-md rounded-full px-3 py-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-white" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="text-white text-xs font-bold font-label tracking-wider uppercase">New Flash Order</span>
+</div>
+<span class="text-white/80 font-bold text-sm">4:20 PM</span>
+</div>
+<div class="space-y-2 mb-6">
+<h2 class="text-white text-3xl font-headline font-extrabold tracking-tight">Fresh Produce Batch</h2>
+<div class="flex items-center gap-4 text-white/90 font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="distance">distance</span>
+<span class="text-sm">2.4 km</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="timer">timer</span>
+<span class="text-sm">12 mins</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div class="flex flex-col">
+<span class="text-white/60 text-[10px] font-bold uppercase tracking-widest">Payment Type</span>
+<div class="bg-tertiary-container text-on-tertiary-container px-3 py-0.5 rounded-full text-xs font-extrabold inline-block mt-1">
+                        COD - $42.50
+                    </div>
+</div>
+<button class="bg-white text-primary px-8 py-3 rounded-full font-bold shadow-xl hover:bg-surface-container-lowest transition-all scale-100 active:scale-95">
+                    Accept Order
+                </button>
+</div>
+</section>
+<!-- Earnings Bento Summary -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-5 rounded-lg flex flex-col justify-between">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Daily Earnings</span>
+<div class="mt-2">
+<span class="text-2xl font-extrabold text-on-surface tracking-tighter">$148.20</span>
+</div>
+</div>
+<div class="bg-surface-container-high p-5 rounded-lg flex flex-col justify-between relative overflow-hidden">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-widest">Efficiency</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="text-2xl font-extrabold text-on-surface tracking-tighter">98%</span>
+<span class="text-[10px] text-primary font-bold">+2.4%</span>
+</div>
+</div>
+</section>
+<!-- Assigned Orders Section -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-headline font-bold text-on-surface tracking-tight">Assigned Orders</h3>
+<span class="bg-primary/10 text-primary px-2.5 py-1 rounded-full text-xs font-bold">3 Active</span>
+</div>
+<div class="space-y-4">
+<!-- Order Card 1: Accepted -->
+<div class="bg-surface-container-lowest p-5 rounded-xl transition-all hover:shadow-[0_10px_30px_rgba(11,28,48,0.04)] relative border-l-4 border-primary/20">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_basket">shopping_basket</span>
+</div>
+<div>
+<p class="text-on-surface font-bold text-sm tracking-tight">Order #MM-9210</p>
+<p class="text-on-surface-variant text-xs">Pickup: Organic Orchard Store</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full mb-1">Accepted</span>
+<span class="text-[10px] text-on-surface-variant font-medium italic">5 mins ago</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-low">
+<div class="flex gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-surface-container-high text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="phone">phone</span>
+                                Contact
+                            </button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-surface-container-high text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="map">map</span>
+                                Map
+                            </button>
+</div>
+<div class="flex items-center gap-1">
+<button class="bg-primary text-white p-2 rounded-full shadow-lg scale-100 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Order Card 2: Pending -->
+<div class="bg-surface-container-lowest p-5 rounded-xl transition-all hover:shadow-[0_10px_30px_rgba(11,28,48,0.04)] relative border-l-4 border-tertiary-container/40">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="grocery">grocery</span>
+</div>
+<div>
+<p class="text-on-surface font-bold text-sm tracking-tight">Order #MM-9214</p>
+<p class="text-on-surface-variant text-xs">Pickup: Green Gourmet Deli</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full mb-1">Pending</span>
+<span class="text-[10px] text-on-surface-variant font-medium italic">12 mins ago</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold text-tertiary uppercase tracking-widest">COD: $18.90</span>
+</div>
+<div class="flex gap-2">
+<button class="bg-primary-container/20 text-primary px-4 py-1.5 rounded-full text-xs font-bold transition-colors hover:bg-primary-container/40">
+                                Start Trip
+                            </button>
+</div>
+</div>
+</div>
+<!-- Order Card 3: Status History / Delivered (Preview) -->
+<div class="bg-surface-container-low/50 p-5 rounded-xl border border-dashed border-outline-variant/30 grayscale opacity-70">
+<div class="flex justify-between items-center">
+<div class="flex gap-3 items-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="task_alt">task_alt</span>
+<div>
+<p class="text-on-surface-variant font-bold text-sm tracking-tight">Order #MM-9205</p>
+<p class="text-on-surface-variant text-[10px] uppercase tracking-widest font-bold">Delivered at 3:15 PM</p>
+</div>
+</div>
+<span class="text-primary font-bold text-sm">+$8.50</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Freshness Indicator Decoration -->
+<div class="w-full h-1 bg-gradient-to-r from-primary via-primary-fixed to-primary-container rounded-full opacity-20"></div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-10px_40px_rgba(11,28,48,0.06)] z-50 rounded-t-[3rem]">
+<!-- Home Active -->
+<a class="flex flex-col items-center justify-center bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-400 rounded-full px-5 py-2 transition-all cubic-bezier(0.4,0,0.2,1) duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider mt-0.5">Home</span>
+</a>
+<!-- Orders Inactive -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 dark:hover:text-green-400 transition-all cubic-bezier(0.4,0,0.2,1) duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider mt-0.5">Orders</span>
+</a>
+<!-- Track Inactive -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 dark:hover:text-green-400 transition-all cubic-bezier(0.4,0,0.2,1) duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider mt-0.5">Track</span>
+</a>
+<!-- Profile Inactive -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 dark:hover:text-green-400 transition-all cubic-bezier(0.4,0,0.2,1) duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider mt-0.5">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button (FAB) - For focus task -->
+<button class="fixed right-6 bottom-32 bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center shadow-[0_20px_40px_rgba(0,110,47,0.2)] hover:scale-105 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined text-[28px]" data-icon="support_agent">support_agent</span>
+</button>
+</body></html>

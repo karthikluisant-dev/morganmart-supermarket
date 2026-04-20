@@ -1,0 +1,74 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+jspm_packages/
+bower_components/
+
+# ── Build output ──────────────────────────────────────────────
+# .NET
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET publish output
+backend/publish/
+backend/src/**/publish/
+
+# Vite / web build
+frontend/web/dist/
+frontend/web/dist.zip
+
+# Expo / React Native build
+Mobile/reactnative/.expo/
+Mobile/reactnative/.expo-shared/
+Mobile/reactnative/android/app/build/
+Mobile/reactnative/android/.gradle/
+Mobile/reactnative/android/build/
+Mobile/reactnative/ios/build/
+Mobile/reactnative/ios/Pods/
+Mobile/reactnative/web-build/
+Mobile/reactnative/dist/
+
+# ── Environment / secrets ─────────────────────────────────────
+.env
+.env.local
+.env.*.local
+Mobile/reactnative/.env
+# Safety net in case prod settings land here later
+backend/src/**/appsettings.Production.json
+
+# ── Logs / caches ─────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.parcel-cache/
+.next/
+coverage/
+.nyc_output/
+
+# ── Editors / OS ──────────────────────────────────────────────
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Misc ──────────────────────────────────────────────────────
+*.tsbuildinfo
+*.pid
+*.seed
+*.pid.lock

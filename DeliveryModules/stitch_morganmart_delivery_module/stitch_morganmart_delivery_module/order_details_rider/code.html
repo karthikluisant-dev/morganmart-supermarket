@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Morganmart Delivery - Order Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#006e2f",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-tertiary-fixed": "#341100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "primary-fixed": "#6bff8f",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "primary": "#006e2f",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#ff8e4d",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed": "#001a42",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9ff",
+                    "primary-fixed-dim": "#4ae176",
+                    "tertiary": "#9d4300",
+                    "secondary-container": "#2170e4",
+                    "outline": "#6d7b6c",
+                    "inverse-surface": "#213145",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-tertiary-fixed-variant": "#783200",
+                    "on-surface-variant": "#3d4a3d",
+                    "secondary": "#0058be",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-high": "#dce9ff",
+                    "outline-variant": "#bccbb9",
+                    "on-tertiary-container": "#6d2d00",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff4ff",
+                    "on-primary-fixed": "#002109",
+                    "surface": "#f8f9ff",
+                    "tertiary-fixed-dim": "#ffb690",
+                    "on-primary-container": "#004b1e",
+                    "surface-variant": "#d3e4fe",
+                    "primary-container": "#22c55e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .freshness-bar {
+            height: 4px;
+            background: linear-gradient(90deg, #006e2f 0%, #6bff8f 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(11,28,48,0.06)] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface hover:bg-green-50 transition-colors active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-xl font-extrabold text-green-700 dark:text-green-500 font-headline tracking-tight">Order #MM-8942</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-500" data-icon="notifications">notifications</span>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a delivery rider with a friendly smile wearing a green uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjkkPjawoo5aZomy1GjrMCWNevsdwgumAI2TR3EO4Mg2qoKk2oQ0DFy1FK0AhA8k89Ap6l8I9P24PB8-nQ-z6OrkTz6YVU-Ee5SFhQKPin4Fm04M1k-jqNnIUxb7QycRxJKj9-VdZp8y94W4ULgJ9PTrTSAI1gbFZ4XY_7cS7NWzKUYg-2YVGPhiHGdyRgY6Jy81656do8e_DfbgIDErmWeFVmTe8yAFG7jKtBySzYjUocj9RoXORLpysK6ODgsDVVkjx_PNCmpgKL"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 max-w-md mx-auto space-y-6">
+<!-- Status & Map Preview Section -->
+<section class="relative h-64 w-full rounded-xl overflow-hidden shadow-[0_20px_40px_rgba(11,28,48,0.06)]">
+<img class="w-full h-full object-cover grayscale-[20%]" data-alt="high angle detailed map view of a suburban neighborhood with clear street markings and green parks" data-location="Chicago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPE7GzbDhsFauA-RXiR9Ks2jgOyhjCs7oHDj3rhc9wqJwrUlQcYYrBl2OgobZ_P2XMY2TouPQ0U7A0YtVmEnFk7gAg7anf4lgLPxjNs4ME9_H30_pO0Lw803i0D3WOWL89r9ZLyZsitzxMPbABzDZo4P7hPHPUvova6VZriYby2DFoX6xGEgFjyoJhBbSaRMgGdsMHSEE0r1gi3ANRYDq_TFtwoBdYy5Ouu3iz7EGUrXgrOAjPF8oaJtdYzskJ7_YSkSrxdl5h4lcf"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-lg shadow-sm">
+<p class="text-[10px] font-label uppercase tracking-widest text-slate-500 mb-1">ETA</p>
+<p class="font-headline font-bold text-lg text-primary">12-15 Mins</p>
+</div>
+<button class="bg-primary text-white flex items-center gap-2 px-6 py-3 rounded-full font-bold shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="directions">directions</span>
+<span>Navigate</span>
+</button>
+</div>
+</section>
+<!-- Customer Card -->
+<section class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(11,28,48,0.04)] relative overflow-hidden">
+<div class="freshness-bar absolute top-0 left-0 w-full"></div>
+<div class="flex items-start justify-between mb-4">
+<div>
+<h2 class="text-[11px] font-label uppercase tracking-widest text-slate-400 mb-1">Customer</h2>
+<h3 class="text-xl font-headline font-bold text-on-surface">Eleanor Shellstrop</h3>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-secondary hover:bg-secondary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</button>
+</div>
+</div>
+<div class="flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="location_on">location_on</span>
+<p class="text-sm leading-relaxed">4582 West Maple Avenue, Apt 4C, North District, Chicago, IL 60612</p>
+</div>
+</section>
+<!-- Payment Highlight Bento -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Payment Type Card (COD Variant Highlighted) -->
+<div class="bg-tertiary-container/10 rounded-xl p-5 border border-tertiary-container/20">
+<p class="text-[10px] font-label uppercase tracking-widest text-on-tertiary-container/70 mb-2">Payment Mode</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="payments">payments</span>
+<span class="font-bold text-tertiary uppercase text-sm">COD</span>
+</div>
+<p class="mt-3 text-xl font-headline font-extrabold text-on-tertiary-container">$42.80</p>
+</div>
+<!-- Alternative State Example (Prepaid) - Not active but shown for logic -->
+<div class="bg-primary-container/10 rounded-xl p-5 border border-primary-container/20 opacity-50 grayscale">
+<p class="text-[10px] font-label uppercase tracking-widest text-on-primary-container/70 mb-2">Paid Online</p>
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+<span class="font-bold uppercase text-sm">Prepaid</span>
+</div>
+<p class="mt-3 text-xl font-headline font-extrabold text-on-primary-container">$0.00</p>
+</div>
+</div>
+<!-- Items Summary -->
+<section class="bg-surface-container-low rounded-xl p-6">
+<div class="flex justify-between items-center mb-6">
+<h2 class="font-headline font-bold text-on-surface">Order Summary</h2>
+<span class="bg-white px-3 py-1 rounded-full text-[11px] font-bold text-slate-500">6 ITEMS</span>
+</div>
+<div class="space-y-4">
+<!-- Item Row 1 -->
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg bg-white p-1 overflow-hidden">
+<img class="w-full h-full object-cover rounded-md" data-alt="close-up of vibrant fresh green organic broccoli florets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0PaA6Wcc3FZaNxu90Wot5twUDDtylE8cEyaAv45HrKIBpaeVbXYptrk7a_t7MJ2ve-g5aCP-11YpxLW2s5sFw0c0P5YRkdZ2m0nn9Ia1WQYHCGQwfMIlxhmNBXEGQOZvidvRqjIN52-qv8KqCYJfrgJbjG5ya09I45JoH7o3Ib4hY2jUUkVmiU6SS7TQBd38qTDGW_JqHbhwOxWYpasa8BADuCerlstEY8QcMVNait1ybl0Y2xtJ9_FBI6XLA828wVTWjRBqXXlhm"/>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface text-sm">Organic Broccoli</p>
+<p class="text-xs text-slate-400">500g</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface text-sm">x2</p>
+<p class="text-xs text-primary font-bold">$4.50</p>
+</div>
+</div>
+<!-- Item Row 2 -->
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg bg-white p-1 overflow-hidden">
+<img class="w-full h-full object-cover rounded-md" data-alt="stack of ripe yellow bananas on a clean white surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4bD-Or9B3NlxyHghmQDP7fDxUfO3hR7m5VnfkyQ2pA_YMVkRt8BoRXSp7Yp7xolSF0JyVyIvCPCR0mfo9QpEKnWH43hOKfGNCDVGigBLqEFLS0i3IByRIdPNrFHoOgDnQsSyFFbGxk4iZI5ec08k0z0jp7lV0m1MGnS0L47-10g7bOF99UJRuXODiZZ4nURhzh-q0-sMYjyO6gzXKQ84VnT_QB-GC3WNWbtnXqDdXbCWuuIoo9ALzO5-pEVULr2IPzPTOrB7pHG1f"/>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface text-sm">Cavendish Bananas</p>
+<p class="text-xs text-slate-400">1 Dozen</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface text-sm">x1</p>
+<p class="text-xs text-primary font-bold">$3.20</p>
+</div>
+</div>
+<!-- Item Row 3 -->
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg bg-white p-1 overflow-hidden">
+<img class="w-full h-full object-cover rounded-md" data-alt="fresh red strawberries in a rustic basket with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOjFk6NPa9hubvjZST-rzoRfTuq2ZcxtJ125h4eX2YyqaiD2-Zk1vhRAJYqTFsbiHAecS3DWYE3Ynp0Jv9-cgqPrTZ2IkwTkwLzq0hNadyBICfeHkBE53MfGjEbtaldinUn8pF0UkXriUKgryszlqKAtfcMaf9pfEMBqlaMqNpCadLzh4v78TOFU548v_ypt2s8Lr4u-ZGCWqGKYTcnhO4q0NkD8UMVEUAqm9Ulv9HLotVV3Z04t08Le_i2jUsksSF9yQh76dSTXUZ"/>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface text-sm">Fresh Strawberries</p>
+<p class="text-xs text-slate-400">250g Box</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface text-sm">x3</p>
+<p class="text-xs text-primary font-bold">$12.00</p>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-200/50 space-y-2">
+<div class="flex justify-between text-xs text-slate-500">
+<span>Subtotal</span>
+<span>$34.20</span>
+</div>
+<div class="flex justify-between text-xs text-slate-500">
+<span>Delivery Fee</span>
+<span>$5.00</span>
+</div>
+<div class="flex justify-between text-xs text-slate-500">
+<span>Taxes</span>
+<span>$3.60</span>
+</div>
+<div class="flex justify-between font-bold text-on-surface pt-2">
+<span>Total Bill</span>
+<span class="text-primary">$42.80</span>
+</div>
+</div>
+</section>
+<!-- Delivery Notes -->
+<section class="bg-surface-container-high/40 rounded-xl p-5 border border-surface-container-highest/50">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-slate-400" data-icon="notes">notes</span>
+<h3 class="text-sm font-bold text-on-surface">Delivery Instructions</h3>
+</div>
+<p class="text-sm text-on-surface-variant italic leading-relaxed">
+                "Please leave it at the doorstep and ring the bell. Be careful with the eggs! Thank you."
+            </p>
+</section>
+</main>
+<!-- Bottom Action Bar (Contextual) -->
+<div class="fixed bottom-0 left-0 w-full bg-white/90 backdrop-blur-2xl px-6 pb-8 pt-4 shadow-[0_-10px_40px_rgba(11,28,48,0.06)] z-50 flex gap-4">
+<button class="flex-[1] bg-surface-container-highest text-primary font-bold py-4 rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+            Start Delivery
+        </button>
+<button class="flex-[2] bg-gradient-to-br from-primary to-primary-container text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            Mark Delivered
+        </button>
+</div>
+<!-- Hidden BottomNavBar (Suppressed for transactional screen) -->
+<nav class="hidden">
+<!-- Structural Placeholder as per hierarchy mandates for Shell Visibility -->
+</nav>
+</body></html>

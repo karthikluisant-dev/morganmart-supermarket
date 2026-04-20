@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#006e2f",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-tertiary-fixed": "#341100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "primary-fixed": "#6bff8f",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "primary": "#006e2f",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#ff8e4d",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed": "#001a42",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9ff",
+                    "primary-fixed-dim": "#4ae176",
+                    "tertiary": "#9d4300",
+                    "secondary-container": "#2170e4",
+                    "outline": "#6d7b6c",
+                    "inverse-surface": "#213145",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-tertiary-fixed-variant": "#783200",
+                    "on-surface-variant": "#3d4a3d",
+                    "secondary": "#0058be",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-high": "#dce9ff",
+                    "outline-variant": "#bccbb9",
+                    "on-tertiary-container": "#6d2d00",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff4ff",
+                    "on-primary-fixed": "#002109",
+                    "surface": "#f8f9ff",
+                    "tertiary-fixed-dim": "#ffb690",
+                    "on-primary-container": "#004b1e",
+                    "surface-variant": "#d3e4fe",
+                    "primary-container": "#22c55e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .freshness-indicator {
+            height: 4px;
+            background: linear-gradient(90deg, #006e2f 0%, #6bff8f 100%);
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .map-gradient-overlay {
+            background: linear-gradient(to top, #f8f9ff 0%, transparent 40%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container">
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(11,28,48,0.06)] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-primary-container">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close-up professional portrait of a smiling young man in a minimalist studio setting with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz8HM3WffvsB4_hu-6GLrAoMbKUY6z2l7knGpoy_hffsIdLxmCWrLQGma1pzPpNCTn0P6dxiwlHGeaP8v2QufzSitVEyoD31J9Qb6HtVuTLkEyyWKGlj583gbnK7xyBy0RAw47YI6vuzJZApvM1dbYpB_3yBQ4piDUezaQgjuWd3X-UERplrz32E-t7EFuKjseWOSP1YZJM-l0bSpbTMs6XMNhxIeWiV9M00inMhBR1rYUYPEviy0lGq0RuyJPcIWjDoojFmUAxSM4"/>
+</div>
+<h1 class="font-headline font-bold tracking-tight text-xl text-green-700 dark:text-green-500">Morganmart</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-green-50 transition-colors text-slate-500">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 min-h-screen px-4 md:px-8 max-w-6xl mx-auto">
+<div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-1">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Order #MM-82910</span>
+<h2 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface">Arriving in 12 mins</h2>
+<p class="text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="local_shipping">local_shipping</span>
+                    Your rider is currently at the pick-up point
+                </p>
+</div>
+<div class="flex gap-3">
+<div class="bg-surface-container-lowest px-6 py-3 rounded-xl border-outline-variant/20 border flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<div>
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-wider">Payment Status</p>
+<p class="font-semibold text-primary">Paid via Apple Pay</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-8 bg-tertiary-container/10 border-l-4 border-tertiary p-4 rounded-r-2xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+</div>
+<div>
+<h4 class="font-bold text-on-tertiary-container">Rider assignment in progress...</h4>
+<p class="text-sm text-on-tertiary-fixed-variant">High demand in your area. We're securing a premium rider for your fresh goods.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-8 space-y-8">
+<div class="relative h-[450px] rounded-xl overflow-hidden shadow-sm bg-surface-container-high border-4 border-surface-container-lowest">
+<img alt="Delivery Map" class="w-full h-full object-cover grayscale-[0.3]" data-alt="High-angle cinematic map view of a modern urban street layout with clean minimalist lines and soft blue tones" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4QSgtV6r8mVOskUgcGGALEa2Uk_q-Yn2p-NGlYUtT4HYCyuB6eDvUKLnN0zes96cBxy0Fcl9Y6-Df0G_-1LJzxLETfOMqSVdQnGASCzkmFCPStouhe-XDd9fTHvj5Qn1CYkPBGj4ZTKAOCOPby0bEm2AceaEQl5_pZVsaUVI4CLWU97iE0FmAQBPB2kW6fEjZj_cjgnYLlz1FZGolnP76ek1uSWFbd_TwB8tEoB77Y_G00E5w_qnnd3pEgwDU-bxumQIv8LcvEo2x"/>
+<div class="absolute inset-0 map-gradient-overlay pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/20 rounded-full animate-ping"></div>
+<div class="relative w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center shadow-lg border-2 border-white">
+<span class="material-symbols-outlined" data-icon="moped">moped</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="glass-card p-4 rounded-lg flex items-center justify-between border border-white/40 shadow-xl">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary">
+<img alt="Rider Photo" class="w-full h-full object-cover" data-alt="Friendly delivery professional portrait wearing a green uniform with a warm smile and outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfjwR0dygKO8B44HumzWnxyZi-f1mT2KO5bWZPCo-JUGxwYo6nqNwTIm9i_0yAeIWQ35jdfD1fiI3YRhqCMODCdPAe8wvjSYbU23G9ge1pMdEirlgynSk-lJlr7byMD1EaDVWsNlD4IT8cIFITbQtu98GQ4I6pgaZK0_7PoDF_XtDUVei6LjT6jCwyLWcm-g6_izKm1yI_4SHroNmRyvkw0D3a02d9Fr-nZCW2NMV1IlYakMgEoDmgVcxAD4plqBAF9PyQKIV0ZZjF"/>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase">Your Rider</p>
+<p class="font-headline font-bold">Marcus Chen</p>
+<p class="text-[10px] flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[12px] fill-current" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+                                        4.9 • 2.4k Deliveries
+                                    </p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-lg">
+<h3 class="font-headline text-xl font-bold mb-8">Delivery Timeline</h3>
+<div class="relative space-y-12 before:absolute before:left-4 before:top-2 before:bottom-2 before:w-0.5 before:bg-outline-variant/30">
+<div class="relative flex gap-6 items-start">
+<div class="z-10 w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Order Received</p>
+<p class="text-sm text-on-surface-variant">We've got your list. Everything's in stock!</p>
+<p class="text-[10px] mt-1 font-mono text-outline uppercase tracking-widest">10:45 AM</p>
+</div>
+</div>
+<div class="relative flex gap-6 items-start">
+<div class="z-10 w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Confirmed &amp; Packing</p>
+<p class="text-sm text-on-surface-variant">Our experts are selecting the freshest picks for you.</p>
+<p class="text-[10px] mt-1 font-mono text-outline uppercase tracking-widest">11:02 AM</p>
+</div>
+</div>
+<div class="relative flex gap-6 items-start">
+<div class="z-10 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center border-4 border-white shadow-[0_0_15px_rgba(34,197,94,0.4)]">
+<span class="material-symbols-outlined text-sm" data-icon="radio_button_checked">radio_button_checked</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-primary">Assigned to Rider</p>
+<p class="text-sm text-on-surface-variant">Marcus is heading to the store to pick up your bags.</p>
+<p class="text-[10px] mt-1 font-mono text-primary font-bold tracking-widest">CURRENTLY</p>
+</div>
+</div>
+<div class="relative flex gap-6 items-start opacity-40">
+<div class="z-10 w-8 h-8 rounded-full bg-outline-variant text-on-surface flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-sm" data-icon="local_shipping">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Out for Delivery</p>
+<p class="text-sm text-on-surface-variant">The fresh haul is on its way to your doorstep.</p>
+</div>
+</div>
+<div class="relative flex gap-6 items-start opacity-40">
+<div class="z-10 w-8 h-8 rounded-full bg-outline-variant text-on-surface flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-sm" data-icon="home">home</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Delivered</p>
+<p class="text-sm text-on-surface-variant">Enjoy your fresh goodies from Morganmart!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm relative overflow-hidden">
+<div class="freshness-indicator"></div>
+<h4 class="font-headline font-bold mb-4">Order Summary</h4>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-14 h-14 rounded-lg bg-surface-container-low p-2">
+<img alt="Strawberries" class="w-full h-full object-contain" data-alt="Close-up of vibrant red organic strawberries with fresh green stems against a clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt7oF4d2vCouVJ582ydSEPpjmozOvF__UJJ_De-eODuDEBeTt3Spe-2BF0pIqAd6cVz25Zu8acHIWL3dquOUXCutSkc6s2n3wXH5Jq6esT5TiYtPLXkIoAEZlhFTnQFeH83NpfU-giCVCvbwH8frHTU66dsnsvEHWMr2FZjoNrZc8dSy1FQysyPtY77ECrS-jAoIRcDGuGOwSJwjeRC4Xk92XVmtqXivLklRbhXgX_blckZD5FXUvaZDvhUsB6pIdJKr-rz99_UaS3"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Organic Strawberries</p>
+<p class="text-xs text-on-surface-variant">500g • $4.99</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-14 h-14 rounded-lg bg-surface-container-low p-2">
+<img alt="Avocados" class="w-full h-full object-contain" data-alt="Pair of perfectly ripe hass avocados, one sliced in half showing the large pit and creamy green texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_n1EhS9yj9f3PgN9zfc9j7siKIGP7Wqiq3vjUTnwUrombLEHhpNLFvTI9qQMtu5IEjq6IIU3nvLANtg__qs9F1X-SsOLiy19-oA8XBSFtzKqoGk7dfCQlV3g4Vb2oPK7HmRVjQynSe7g2hBH0GxMJH5kV3BogIhIZW-oRxmVOYfZiUSDuD1idjx__75lOjD4KBFPzAaR6mDFVck3Z9o_QOLv1iYtCLyXwM39ZPKZQxSZiCfiPK8jKXo6SS60SLTMRzWS2Gy7Rm7Hh"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Premium Hass Avocado</p>
+<p class="text-xs text-on-surface-variant">2 Units • $3.50</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-14 h-14 rounded-lg bg-surface-container-low p-2">
+<img alt="Milk" class="w-full h-full object-contain" data-alt="Glass bottle of fresh whole milk with condensation droplets in a bright clean kitchen setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbogrFVrKkfgObHhpMm1AXcBRqCa0GkyEF6f2q7YEJPCr_SQWyqYOGbbDvwi7L87yRpIrkEuu4_hONSBBGhflBE8udrfgibBk6tjgADE8-IjsubUPWRvXe_ySxVp1tyr-5GGd0L7jfp6lyA_iEAU9wrgGZyYDGguhze8QROzFewHQo-vp_3ZkIxel9SKMlfNniOmL0bxOt-ZSWGeIecZVQ0J1NBns5QkFUtQFKEOWknDAmto776aDA2tRT4THzrEoTR-63IPU9qDOX"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Farm Fresh Whole Milk</p>
+<p class="text-xs text-on-surface-variant">1L • $2.20</p>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-6 border-t border-outline-variant/10 space-y-2">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="font-semibold">$10.69</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Delivery Fee</span>
+<span class="font-semibold text-primary">FREE</span>
+</div>
+<div class="flex justify-between text-lg font-bold pt-2">
+<span>Total</span>
+<span>$10.69</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container p-6 rounded-lg">
+<h4 class="font-headline font-bold mb-4">Delivery Address</h4>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-bold text-sm">Office (Home Base)</p>
+<p class="text-sm text-on-surface-variant leading-tight">244 California St, Suite 400<br/>San Francisco, CA 94111</p>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-white font-bold rounded-full shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span>
+                    Need help with this order?
+                </button>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-10px_40px_rgba(11,28,48,0.06)] z-50 rounded-t-[3rem]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-400 rounded-full px-5 py-2 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="local_shipping">local_shipping</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Track</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>

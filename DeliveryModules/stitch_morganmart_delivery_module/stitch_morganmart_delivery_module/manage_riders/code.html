@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Morganmart Delivery - Manage Riders</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#006e2f",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-tertiary-fixed": "#341100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#4ae176",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "primary-fixed": "#6bff8f",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "primary": "#006e2f",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#ff8e4d",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed": "#001a42",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9ff",
+                    "primary-fixed-dim": "#4ae176",
+                    "tertiary": "#9d4300",
+                    "secondary-container": "#2170e4",
+                    "outline": "#6d7b6c",
+                    "inverse-surface": "#213145",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-tertiary-fixed-variant": "#783200",
+                    "on-surface-variant": "#3d4a3d",
+                    "secondary": "#0058be",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-high": "#dce9ff",
+                    "outline-variant": "#bccbb9",
+                    "on-tertiary-container": "#6d2d00",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff4ff",
+                    "on-primary-fixed": "#002109",
+                    "surface": "#f8f9ff",
+                    "tertiary-fixed-dim": "#ffb690",
+                    "on-primary-container": "#004b1e",
+                    "surface-variant": "#d3e4fe",
+                    "primary-container": "#22c55e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .freshness-indicator {
+        height: 4px;
+        background: linear-gradient(90deg, #006e2f 0%, #22c55e 100%);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      h1, h2, h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(11,28,48,0.06)]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="Manager Profile" class="w-full h-full object-cover" data-alt="portrait of a professional male fleet manager in a clean white shirt with a friendly and confident expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfc8ATb_1mBpQpdb1A6Q-tH2hbSTsPqs6os052yh4M3s6YnX63FbUi9Oy-FRVF61tVgJpgCpQHo3V_99PaQLqYCwkUn0MoPbaSB_4japC3dpXaJW9KHRP4hyCJjD21s8hs39H-8aubO7LECWiG46WzhBn-Wkr2sOebgzDvaDm8bUSuOP4rW30lCXBy5OiFaOSMmZbGToM8cVFHv-nsTWSCmrAinSahYf885_Ik70LN2bKw-bFyt0wgjlwTnzgfYDiulNWLXP6_0QHX"/>
+</div>
+<span class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-xl text-green-700 dark:text-green-500">Morganmart</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors text-slate-500">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto">
+<!-- Hero & Action Section -->
+<section class="mb-12 relative">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<h1 class="text-5xl font-['Plus_Jakarta_Sans'] font-extrabold tracking-tight text-on-surface mb-4 leading-tight">
+                        Fleet <span class="text-primary">Management</span>
+</h1>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Monitor, optimize, and expand your delivery network. Track real-time performance of your 24 active riders.
+                    </p>
+</div>
+<button class="flex items-center gap-2 bg-gradient-to-br from-primary to-primary-container text-white px-8 py-4 rounded-full font-bold shadow-lg hover:scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span>Add New Rider</span>
+</button>
+</div>
+</section>
+<!-- Stats Overview Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-12">
+<div class="col-span-1 md:col-span-2 bg-surface-container-low p-8 rounded-xl flex flex-col justify-between overflow-hidden relative group">
+<div class="z-10">
+<span class="text-label-sm font-bold uppercase tracking-widest text-primary mb-2 block">Total Efficiency</span>
+<h3 class="text-4xl font-extrabold text-on-surface mb-1">94.8%</h3>
+<p class="text-sm text-on-surface-variant">Across all active deliveries today</p>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[120px]" data-icon="speed">speed</span>
+</div>
+<div class="mt-8 z-10">
+<div class="h-2 w-full bg-outline-variant/20 rounded-full">
+<div class="h-full bg-primary rounded-full w-[94.8%]"></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 shadow-sm flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center mb-4 text-on-primary-container">
+<span class="material-symbols-outlined" data-icon="electric_scooter">electric_scooter</span>
+</div>
+<h4 class="text-2xl font-bold text-on-surface">18</h4>
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Riders Online</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 shadow-sm flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 bg-tertiary-container/20 rounded-full flex items-center justify-center mb-4 text-on-tertiary-container">
+<span class="material-symbols-outlined" data-icon="avg_time">avg_time</span>
+</div>
+<h4 class="text-2xl font-bold text-on-surface">22m</h4>
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Avg Delivery</p>
+</div>
+</section>
+<!-- Riders List Controls -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+<h2 class="text-2xl font-bold text-on-surface">Active Fleet</h2>
+<div class="flex gap-2 w-full md:w-auto overflow-x-auto pb-2">
+<button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap">All Riders</button>
+<button class="bg-surface-container-highest text-primary px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap">Online Only</button>
+<button class="bg-surface-container-highest text-primary px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap">Top Performers</button>
+</div>
+</div>
+<!-- Riders Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Rider Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-md transition-shadow relative">
+<div class="freshness-indicator"></div>
+<div class="p-6">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Rider Photo" class="w-14 h-14 rounded-full object-cover" data-alt="portrait of a energetic delivery man wearing a green polo shirt and a warm friendly smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4O-T4TSja8iE2QqYi3CmnZXBqUQzKzO8htsEi9aOoZylrgK5a4vP4hLGcd2EEe54TsNY2vYdBpf1uNZdhyOq6W24NX0a5_-h9oSZtKkQ1eifQkDxZg-AwbdFErLNI5bgR-XVL1gS2tIz0TCrOMp4uB4HC73O8rMm2JxNbJaexiIrqto7xJRp6eIzHzzeq2dpmt1v5nr3JO2PAR4zbz-UK7Nuukp1mWSBZRPTbzDTmhEaxEs6LZzpTpnzuX2k97fsOoke_eCND9WvW"/>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-primary-container border-2 border-white rounded-full"></div>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Alex Rivera</h3>
+<p class="text-sm text-on-surface-variant">ID: #RDR-2091</p>
+</div>
+</div>
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Online</span>
+</div>
+<div class="grid grid-cols-3 gap-2 mb-6">
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Deliveries</p>
+<p class="font-bold text-primary">142</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Rating</p>
+<p class="font-bold text-primary">4.9</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Shift</p>
+<p class="font-bold text-primary">6h</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 bg-surface-container-high text-on-surface py-2 rounded-full text-sm font-bold hover:bg-surface-container-highest transition-colors">Manage</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Rider Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-md transition-shadow relative">
+<div class="p-6">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Rider Photo" class="w-14 h-14 rounded-full object-cover" data-alt="portrait of a focused professional female delivery driver in casual attire with a bright urban background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY6yqT_3ECIGcT-NkQ57Dg8PXRAEIw7Dp59yEjHfm28EtZ-MCeouQrVVWNLEZkYy02gd7kDLYE3lMu060M7PIMjGpIvCHUQ6mz7jQGEN8JbBim-L-4ltxVD4mgG0vsfeftclPkPGtFNbjYiEYWg-Kks4fDvPbfUF_YBz54yz5jrsz3bdCph5PPtrNH67CnJFGw-my0BOq__tbqHsfRfCpRPEXNhjhaiFkZ2R-dPCunST-6flO7MmuF7c15GltFJM0yklVapO51XL8s"/>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-error-container border-2 border-white rounded-full"></div>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Sarah Jenkins</h3>
+<p class="text-sm text-on-surface-variant">ID: #RDR-2092</p>
+</div>
+</div>
+<span class="bg-outline-variant/20 text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Offline</span>
+</div>
+<div class="grid grid-cols-3 gap-2 mb-6">
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Deliveries</p>
+<p class="font-bold text-primary">89</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Rating</p>
+<p class="font-bold text-primary">4.7</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Shift</p>
+<p class="font-bold text-primary">0h</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 bg-surface-container-high text-on-surface py-2 rounded-full text-sm font-bold hover:bg-surface-container-highest transition-colors">Manage</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Rider Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-md transition-shadow relative">
+<div class="freshness-indicator"></div>
+<div class="p-6">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Rider Photo" class="w-14 h-14 rounded-full object-cover" data-alt="portrait of a cheerful middle-aged delivery courier with friendly wrinkles and a welcoming smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM1F7-ANsYAhM4XPvOMja5tzmGm4WSbRSZWNgsA4ZYwaEdBNYzKZt-18Dopp80g7MIWISxnGNRCtYKNQehTE2dxDIQ44VoNKLTr0d5xM11zFtpWyJNAgE_Qu0E23fxzk4L0CYn55QvcgbSUj1oxri2dAO1BDqekIIU4Y1JQei3zOS5RKmPlF9a-EkhlLSngW967EHCbEjI7DDJ185OstEdYC5N4kBCBm5TzStfmlOKDA0qMf1Er7pQby5IcMVlFmN_mRNEFBfqT2ka"/>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-primary-container border-2 border-white rounded-full"></div>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Mark Thompson</h3>
+<p class="text-sm text-on-surface-variant">ID: #RDR-2095</p>
+</div>
+</div>
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Online</span>
+</div>
+<div class="grid grid-cols-3 gap-2 mb-6">
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Deliveries</p>
+<p class="font-bold text-primary">214</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Rating</p>
+<p class="font-bold text-primary">5.0</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase">Shift</p>
+<p class="font-bold text-primary">4h</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 bg-surface-container-high text-on-surface py-2 rounded-full text-sm font-bold hover:bg-surface-container-highest transition-colors">Manage</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (The Footer Anchor) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-10px_40px_rgba(11,28,48,0.06)] rounded-t-[3rem] z-50">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-green-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Track</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-400 rounded-full px-5 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>
